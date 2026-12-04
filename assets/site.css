@@ -723,6 +723,7 @@ footer a:hover {
 footer {
   border-top: 1px solid #726a50;
   min-height: 84px;
+  flex-wrap: wrap;
   gap: 26px;
 }
 footer > a:nth-child(2) {
@@ -969,6 +970,7 @@ footer a:not(.brand) {
   footer {
     gap: 12px;
     min-height: 66px;
+    padding-block: 14px;
   }
   footer > a:nth-child(2) {
     display: none;
